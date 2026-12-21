@@ -1,0 +1,3 @@
+# Windows launcher needs CRLF, shell launcher needs LF; keep both stable regardless of editor/OS.
+*.bat text eol=crlf
+*.sh text eol=lf

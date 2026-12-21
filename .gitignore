@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+static/vue/
+.e2e-bundle/
+node_modules/
+data/
