@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SpeakMate｜AI 英语口语陪练
 
 SpeakMate 是一个本地运行的英语口语练习工具。当前版本开始迁移到 **Vue 3 + Vite** 前端，继续使用 **Python Flask + DeepSeek API** 后端。
