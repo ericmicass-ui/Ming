@@ -1,0 +1,120 @@
+test_missing_vue_build_is_a_clear_503_not_a_stale_page (test_app.SpeakMateRegressionTests.test_missing_vue_build_is_a_clear_503_not_a_stale_page) ... ok
+test_non_string_level_or_mode_is_a_400_not_a_crash (test_app.SpeakMateRegressionTests.test_non_string_level_or_mode_is_a_400_not_a_crash) ... ok
+test_rate_limit_returns_json (test_app.SpeakMateRegressionTests.test_rate_limit_returns_json) ... ok
+test_tutor_accepts_plain_text_from_json_mode_compatible_gateway (test_app.SpeakMateRegressionTests.test_tutor_accepts_plain_text_from_json_mode_compatible_gateway) ... ok
+test_tutor_context_uses_real_newlines (test_app.SpeakMateRegressionTests.test_tutor_context_uses_real_newlines) ... ok
+test_tutor_parses_markdown_fenced_json (test_app.SpeakMateRegressionTests.test_tutor_parses_markdown_fenced_json) ... ok
+test_unknown_api_route_returns_json (test_app.SpeakMateRegressionTests.test_unknown_api_route_returns_json) ... ok
+test_vue_index_is_never_cached (test_app.SpeakMateRegressionTests.test_vue_index_is_never_cached) ... /usr/lib/python3.12/unittest/case.py:589: ResourceWarning: unclosed file <_io.BufferedReader name='/home/claude/clean/static/vue/index.html'>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_wrong_method_on_api_returns_json (test_app.SpeakMateRegressionTests.test_wrong_method_on_api_returns_json) ... ok
+test_chat_rejects_missing_topic (test_app.SpeakMateRouteTests.test_chat_rejects_missing_topic) ... ok
+test_chat_rejects_non_json (test_app.SpeakMateRouteTests.test_chat_rejects_non_json) ... ok
+test_empty_hint_is_rejected (test_app.SpeakMateRouteTests.test_empty_hint_is_rejected) ... ok
+test_guided_summary_does_not_ask_for_interview_review (test_app.SpeakMateRouteTests.test_guided_summary_does_not_ask_for_interview_review) ... ok
+test_health_endpoint (test_app.SpeakMateRouteTests.test_health_endpoint) ... ok
+test_hint_action (test_app.SpeakMateRouteTests.test_hint_action) ... ok
+test_history_limit_is_enforced (test_app.SpeakMateRouteTests.test_history_limit_is_enforced) ... ok
+test_home_page (test_app.SpeakMateRouteTests.test_home_page) ... ok
+test_interview_summary_asks_for_interview_review (test_app.SpeakMateRouteTests.test_interview_summary_asks_for_interview_review) ... ok
+test_invalid_reply_schema_retries_once (test_app.SpeakMateRouteTests.test_invalid_reply_schema_retries_once) ... ok
+test_prompt_builds_for_every_level_and_mode (test_app.SpeakMateRouteTests.test_prompt_builds_for_every_level_and_mode) ... ok
+test_start_action_reaches_model (test_app.SpeakMateRouteTests.test_start_action_reaches_model) ... ok
+test_summary_action (test_app.SpeakMateRouteTests.test_summary_action) ... ok
+test_unparseable_json_retries_once (test_app.SpeakMateRouteTests.test_unparseable_json_retries_once) ... ok
+test_unparseable_json_twice_returns_502 (test_app.SpeakMateRouteTests.test_unparseable_json_twice_returns_502) ... ok
+test_useful_phrases_are_normalised_to_en_zh (test_app.SpeakMateRouteTests.test_useful_phrases_are_normalised_to_en_zh) ... ok
+test_error_bodies_never_leak_to_the_client (test_app.UpstreamFailureTests.test_error_bodies_never_leak_to_the_client) ... ok
+test_health_never_reveals_the_key (test_app.UpstreamFailureTests.test_health_never_reveals_the_key) ... ok
+test_http_errors_map_to_readable_messages (test_app.UpstreamFailureTests.test_http_errors_map_to_readable_messages) ... ok
+test_missing_api_key_is_explained (test_app.UpstreamFailureTests.test_missing_api_key_is_explained) ... ok
+test_timeout_and_connection_errors (test_app.UpstreamFailureTests.test_timeout_and_connection_errors) ... ok
+test_truncated_reply_is_retried_then_reported (test_app.UpstreamFailureTests.test_truncated_reply_is_retried_then_reported) ... ok
+test_main_reuses_running_server_and_does_not_stop_it (test_desktop.EmbeddedServerTests.test_main_reuses_running_server_and_does_not_stop_it) ... 127.0.0.1 - - [21/Dec/2026 02:45:13] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:45:13] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:45:13] "GET /api/health HTTP/1.1" 200 -
+ok
+test_main_starts_and_stops_its_own_server (test_desktop.EmbeddedServerTests.test_main_starts_and_stops_its_own_server) ... 127.0.0.1 - - [21/Dec/2026 02:45:13] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:45:13] "GET /api/health HTTP/1.1" 200 -
+ok
+test_serves_health_then_stops_and_frees_the_port (test_desktop.EmbeddedServerTests.test_serves_health_then_stops_and_frees_the_port) ... 127.0.0.1 - - [21/Dec/2026 02:45:14] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:45:14] "GET /api/health HTTP/1.1" 200 -
+ok
+test_created_once_when_frozen_and_never_overwritten (test_desktop.EnvTemplateTests.test_created_once_when_frozen_and_never_overwritten) ... ok
+test_not_created_in_source_checkout (test_desktop.EnvTemplateTests.test_not_created_in_source_checkout) ... ok
+test_db_env_override_still_wins (test_desktop.PathsTests.test_db_env_override_still_wins) ... ok
+test_frozen_uses_bundle_for_resources_and_user_folder_for_data (test_desktop.PathsTests.test_frozen_uses_bundle_for_resources_and_user_folder_for_data) ... ok
+test_source_checkout_keeps_everything_in_project_folder (test_desktop.PathsTests.test_source_checkout_keeps_everything_in_project_folder) ... ok
+test_user_home_follows_platform_conventions (test_desktop.PathsTests.test_user_home_follows_platform_conventions) ... ok
+test_non_speakmate_listener_is_not_mistaken_for_speakmate (test_desktop.PortTests.test_non_speakmate_listener_is_not_mistaken_for_speakmate) ... ok
+test_pick_port_falls_back_when_taken (test_desktop.PortTests.test_pick_port_falls_back_when_taken) ... ok
+test_pick_port_prefers_requested_when_free (test_desktop.PortTests.test_pick_port_prefers_requested_when_free) ... ok
+test_read_port_validation (test_desktop.PortTests.test_read_port_validation) ... ok
+test_gives_up_after_timeout (test_desktop.SaveBeforeCloseTests.test_gives_up_after_timeout) ... ok
+test_probe_failure_does_not_block_closing (test_desktop.SaveBeforeCloseTests.test_probe_failure_does_not_block_closing) ... ok
+test_returns_immediately_when_nothing_pending (test_desktop.SaveBeforeCloseTests.test_returns_immediately_when_nothing_pending) ... ok
+test_waits_until_saved (test_desktop.SaveBeforeCloseTests.test_waits_until_saved) ... ok
+test_broken_dialog_does_not_trap_the_person (test_desktop.WindowTests.test_broken_dialog_does_not_trap_the_person) ... ok
+test_page_already_gone_never_traps_the_person (test_desktop.WindowTests.test_page_already_gone_never_traps_the_person) ... ok
+test_parse_save_state_accepts_json_text_dicts_and_garbage (test_desktop.WindowTests.test_parse_save_state_accepts_json_text_dicts_and_garbage) ... ok
+test_permanently_refused_data_is_not_reported_as_saved (test_desktop.WindowTests.test_permanently_refused_data_is_not_reported_as_saved) ... ok
+test_person_may_close_anyway_after_the_warning (test_desktop.WindowTests.test_person_may_close_anyway_after_the_warning) ... ok
+test_window_enables_downloads_and_guards_closing (test_desktop.WindowTests.test_window_enables_downloads_and_guards_closing) ... ok
+test_writes_still_failing_after_the_wait_are_not_reported_as_saved (test_desktop.WindowTests.test_writes_still_failing_after_the_wait_are_not_reported_as_saved) ... ok
+test_built_page_declares_a_favicon_so_no_favicon_ico_404 (test_hygiene.HygieneTests.test_built_page_declares_a_favicon_so_no_favicon_ico_404) ... ok
+test_source_index_declares_a_favicon (test_hygiene.HygieneTests.test_source_index_declares_a_favicon) ... ok
+test_tests_never_leave_file_handles_open (test_hygiene.HygieneTests.test_tests_never_leave_file_handles_open) ... ok
+test_api_responses_do_not_contain_the_api_key (test_security.NoSecretsOverHttpTests.test_api_responses_do_not_contain_the_api_key) ... ok
+test_env_and_database_are_never_served (test_security.NoSecretsOverHttpTests.test_env_and_database_are_never_served) ... ok
+test_desktop_health_probe_still_recognises_the_server (test_security.OriginTests.test_desktop_health_probe_still_recognises_the_server) ... 127.0.0.1 - - [21/Dec/2026 02:45:17] "GET /api/health HTTP/1.1" 200 -
+ok
+test_foreign_origin_cannot_write (test_security.OriginTests.test_foreign_origin_cannot_write) ... ok
+test_foreign_origin_is_refused_on_api_routes (test_security.OriginTests.test_foreign_origin_is_refused_on_api_routes) ... ok
+test_local_origins_are_not_affected (test_security.OriginTests.test_local_origins_are_not_affected) ... ok
+test_look_alike_and_opaque_origins_are_refused (test_security.OriginTests.test_look_alike_and_opaque_origins_are_refused) ... ok
+test_pages_and_assets_are_not_origin_checked (test_security.OriginTests.test_pages_and_assets_are_not_origin_checked) ... ok
+test_requests_without_origin_are_not_affected (test_security.OriginTests.test_requests_without_origin_are_not_affected) ... ok
+test_any_port_is_fine_for_local_hosts (test_security.TrustedHostTests.test_any_port_is_fine_for_local_hosts) ... ok
+test_config_lists_exactly_the_local_hosts (test_security.TrustedHostTests.test_config_lists_exactly_the_local_hosts) ... ok
+test_every_route_checks_the_host (test_security.TrustedHostTests.test_every_route_checks_the_host) ... ok
+test_localhost_is_served (test_security.TrustedHostTests.test_localhost_is_served) ... ok
+test_look_alike_hosts_are_rejected (test_security.TrustedHostTests.test_look_alike_hosts_are_rejected) ... ok
+test_loopback_ip_is_served (test_security.TrustedHostTests.test_loopback_ip_is_served) ... ok
+test_real_server_checks_the_host_header (test_security.TrustedHostTests.test_real_server_checks_the_host_header)
+Through a real socket and werkzeug server (how PyWebView and browsers connect), not the test client. ... 127.0.0.1 - - [21/Dec/2026 02:45:17] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:45:17] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 02:45:17] "[31m[1mGET /api/health HTTP/1.1[0m" 400 -
+127.0.0.1 - - [21/Dec/2026 02:45:17] "[31m[1mGET /api/health HTTP/1.1[0m" 400 -
+ok
+test_rejected_host_cannot_reach_the_ai_endpoints (test_security.TrustedHostTests.test_rejected_host_cannot_reach_the_ai_endpoints) ... ok
+test_rejected_host_cannot_write_or_read_learner_data (test_security.TrustedHostTests.test_rejected_host_cannot_write_or_read_learner_data) ... ok
+test_untrusted_host_is_rejected_with_400 (test_security.TrustedHostTests.test_untrusted_host_is_rejected_with_400) ... ok
+test_a_full_size_value_made_of_json_escapes_still_fits (test_storage_api.StorageApiTests.test_a_full_size_value_made_of_json_escapes_still_fits) ... ok
+test_ai_endpoints_keep_their_small_body_limit (test_storage_api.StorageApiTests.test_ai_endpoints_keep_their_small_body_limit) ... ok
+test_an_oversize_value_is_refused_even_though_the_body_is_under_the_body_limit (test_storage_api.StorageApiTests.test_an_oversize_value_is_refused_even_though_the_body_is_under_the_body_limit) ... ok
+test_ascii_value_at_exactly_the_limit_is_saved_and_one_byte_more_is_refused (test_storage_api.StorageApiTests.test_ascii_value_at_exactly_the_limit_is_saved_and_one_byte_more_is_refused) ... ok
+test_bad_shapes_are_400_json (test_storage_api.StorageApiTests.test_bad_shapes_are_400_json) ... ok
+test_body_limit_covers_every_whitelisted_key_at_full_size (test_storage_api.StorageApiTests.test_body_limit_covers_every_whitelisted_key_at_full_size) ... ok
+test_body_over_the_cap_is_413_json_and_writes_nothing (test_storage_api.StorageApiTests.test_body_over_the_cap_is_413_json_and_writes_nothing) ... ok
+test_chinese_value_is_measured_in_bytes_not_characters (test_storage_api.StorageApiTests.test_chinese_value_is_measured_in_bytes_not_characters) ... ok
+test_concurrent_writers_do_not_corrupt_or_lock (test_storage_api.StorageApiTests.test_concurrent_writers_do_not_corrupt_or_lock) ... ok
+test_data_survives_a_server_restart (test_storage_api.StorageApiTests.test_data_survives_a_server_restart) ... ok
+test_empty_database_reads_as_empty_and_creates_file (test_storage_api.StorageApiTests.test_empty_database_reads_as_empty_and_creates_file) ... ok
+test_large_payload_is_accepted_above_the_ai_endpoint_limit (test_storage_api.StorageApiTests.test_large_payload_is_accepted_above_the_ai_endpoint_limit) ... ok
+test_limit_is_30_mib_of_bytes (test_storage_api.StorageApiTests.test_limit_is_30_mib_of_bytes) ... ok
+test_mixed_multibyte_text_survives_a_roundtrip (test_storage_api.StorageApiTests.test_mixed_multibyte_text_survives_a_roundtrip) ... ok
+test_roundtrip_overwrite_and_remove (test_storage_api.StorageApiTests.test_roundtrip_overwrite_and_remove) ... ok
+test_text_that_cannot_be_encoded_is_a_clean_400_not_a_500 (test_storage_api.StorageApiTests.test_text_that_cannot_be_encoded_is_a_clean_400_not_a_500) ... ok
+test_two_full_size_values_fit_in_one_request (test_storage_api.StorageApiTests.test_two_full_size_values_fit_in_one_request) ... ok
+test_unicode_survives (test_storage_api.StorageApiTests.test_unicode_survives) ... ok
+test_unknown_key_is_rejected_and_nothing_is_written (test_storage_api.StorageApiTests.test_unknown_key_is_rejected_and_nothing_is_written) ... ok
+test_value_over_the_limit_is_rejected (test_storage_api.StorageApiTests.test_value_over_the_limit_is_rejected) ... ok
+test_write_is_atomic_when_one_entry_is_invalid (test_storage_api.StorageApiTests.test_write_is_atomic_when_one_entry_is_invalid) ... ok
+test_wrong_method_is_json_405 (test_storage_api.StorageApiTests.test_wrong_method_is_json_405) ... ok
+
+----------------------------------------------------------------------
+Ran 99 tests in 8.027s
+
+OK

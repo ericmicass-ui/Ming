@@ -1,0 +1,328 @@
+## backend (99)
+test_app.SpeakMateRegressionTests.test_missing_vue_build_is_a_clear_503_not_a_stale_page
+test_app.SpeakMateRegressionTests.test_non_string_level_or_mode_is_a_400_not_a_crash
+test_app.SpeakMateRegressionTests.test_rate_limit_returns_json
+test_app.SpeakMateRegressionTests.test_tutor_accepts_plain_text_from_json_mode_compatible_gateway
+test_app.SpeakMateRegressionTests.test_tutor_context_uses_real_newlines
+test_app.SpeakMateRegressionTests.test_tutor_parses_markdown_fenced_json
+test_app.SpeakMateRegressionTests.test_unknown_api_route_returns_json
+test_app.SpeakMateRegressionTests.test_vue_index_is_never_cached
+test_app.SpeakMateRegressionTests.test_wrong_method_on_api_returns_json
+test_app.SpeakMateRouteTests.test_chat_rejects_missing_topic
+test_app.SpeakMateRouteTests.test_chat_rejects_non_json
+test_app.SpeakMateRouteTests.test_empty_hint_is_rejected
+test_app.SpeakMateRouteTests.test_guided_summary_does_not_ask_for_interview_review
+test_app.SpeakMateRouteTests.test_health_endpoint
+test_app.SpeakMateRouteTests.test_hint_action
+test_app.SpeakMateRouteTests.test_history_limit_is_enforced
+test_app.SpeakMateRouteTests.test_home_page
+test_app.SpeakMateRouteTests.test_interview_summary_asks_for_interview_review
+test_app.SpeakMateRouteTests.test_invalid_reply_schema_retries_once
+test_app.SpeakMateRouteTests.test_prompt_builds_for_every_level_and_mode
+test_app.SpeakMateRouteTests.test_start_action_reaches_model
+test_app.SpeakMateRouteTests.test_summary_action
+test_app.SpeakMateRouteTests.test_unparseable_json_retries_once
+test_app.SpeakMateRouteTests.test_unparseable_json_twice_returns_502
+test_app.SpeakMateRouteTests.test_useful_phrases_are_normalised_to_en_zh
+test_app.UpstreamFailureTests.test_error_bodies_never_leak_to_the_client
+test_app.UpstreamFailureTests.test_health_never_reveals_the_key
+test_app.UpstreamFailureTests.test_http_errors_map_to_readable_messages
+test_app.UpstreamFailureTests.test_missing_api_key_is_explained
+test_app.UpstreamFailureTests.test_timeout_and_connection_errors
+test_app.UpstreamFailureTests.test_truncated_reply_is_retried_then_reported
+test_desktop.EmbeddedServerTests.test_main_reuses_running_server_and_does_not_stop_it
+test_desktop.EmbeddedServerTests.test_main_starts_and_stops_its_own_server
+test_desktop.EmbeddedServerTests.test_serves_health_then_stops_and_frees_the_port
+test_desktop.EnvTemplateTests.test_created_once_when_frozen_and_never_overwritten
+test_desktop.EnvTemplateTests.test_not_created_in_source_checkout
+test_desktop.PathsTests.test_db_env_override_still_wins
+test_desktop.PathsTests.test_frozen_uses_bundle_for_resources_and_user_folder_for_data
+test_desktop.PathsTests.test_source_checkout_keeps_everything_in_project_folder
+test_desktop.PathsTests.test_user_home_follows_platform_conventions
+test_desktop.PortTests.test_non_speakmate_listener_is_not_mistaken_for_speakmate
+test_desktop.PortTests.test_pick_port_falls_back_when_taken
+test_desktop.PortTests.test_pick_port_prefers_requested_when_free
+test_desktop.PortTests.test_read_port_validation
+test_desktop.SaveBeforeCloseTests.test_gives_up_after_timeout
+test_desktop.SaveBeforeCloseTests.test_probe_failure_does_not_block_closing
+test_desktop.SaveBeforeCloseTests.test_returns_immediately_when_nothing_pending
+test_desktop.SaveBeforeCloseTests.test_waits_until_saved
+test_desktop.WindowTests.test_broken_dialog_does_not_trap_the_person
+test_desktop.WindowTests.test_page_already_gone_never_traps_the_person
+test_desktop.WindowTests.test_parse_save_state_accepts_json_text_dicts_and_garbage
+test_desktop.WindowTests.test_permanently_refused_data_is_not_reported_as_saved
+test_desktop.WindowTests.test_person_may_close_anyway_after_the_warning
+test_desktop.WindowTests.test_window_enables_downloads_and_guards_closing
+test_desktop.WindowTests.test_writes_still_failing_after_the_wait_are_not_reported_as_saved
+test_hygiene.HygieneTests.test_built_page_declares_a_favicon_so_no_favicon_ico_404
+test_hygiene.HygieneTests.test_source_index_declares_a_favicon
+test_hygiene.HygieneTests.test_tests_never_leave_file_handles_open
+test_security.NoSecretsOverHttpTests.test_api_responses_do_not_contain_the_api_key
+test_security.NoSecretsOverHttpTests.test_env_and_database_are_never_served
+test_security.OriginTests.test_desktop_health_probe_still_recognises_the_server
+test_security.OriginTests.test_foreign_origin_cannot_write
+test_security.OriginTests.test_foreign_origin_is_refused_on_api_routes
+test_security.OriginTests.test_local_origins_are_not_affected
+test_security.OriginTests.test_look_alike_and_opaque_origins_are_refused
+test_security.OriginTests.test_pages_and_assets_are_not_origin_checked
+test_security.OriginTests.test_requests_without_origin_are_not_affected
+test_security.TrustedHostTests.test_any_port_is_fine_for_local_hosts
+test_security.TrustedHostTests.test_config_lists_exactly_the_local_hosts
+test_security.TrustedHostTests.test_every_route_checks_the_host
+test_security.TrustedHostTests.test_localhost_is_served
+test_security.TrustedHostTests.test_look_alike_hosts_are_rejected
+test_security.TrustedHostTests.test_loopback_ip_is_served
+test_security.TrustedHostTests.test_real_server_checks_the_host_header
+test_security.TrustedHostTests.test_rejected_host_cannot_reach_the_ai_endpoints
+test_security.TrustedHostTests.test_rejected_host_cannot_write_or_read_learner_data
+test_security.TrustedHostTests.test_untrusted_host_is_rejected_with_400
+test_storage_api.StorageApiTests.test_a_full_size_value_made_of_json_escapes_still_fits
+test_storage_api.StorageApiTests.test_ai_endpoints_keep_their_small_body_limit
+test_storage_api.StorageApiTests.test_an_oversize_value_is_refused_even_though_the_body_is_under_the_body_limit
+test_storage_api.StorageApiTests.test_ascii_value_at_exactly_the_limit_is_saved_and_one_byte_more_is_refused
+test_storage_api.StorageApiTests.test_bad_shapes_are_400_json
+test_storage_api.StorageApiTests.test_body_limit_covers_every_whitelisted_key_at_full_size
+test_storage_api.StorageApiTests.test_body_over_the_cap_is_413_json_and_writes_nothing
+test_storage_api.StorageApiTests.test_chinese_value_is_measured_in_bytes_not_characters
+test_storage_api.StorageApiTests.test_concurrent_writers_do_not_corrupt_or_lock
+test_storage_api.StorageApiTests.test_data_survives_a_server_restart
+test_storage_api.StorageApiTests.test_empty_database_reads_as_empty_and_creates_file
+test_storage_api.StorageApiTests.test_large_payload_is_accepted_above_the_ai_endpoint_limit
+test_storage_api.StorageApiTests.test_limit_is_30_mib_of_bytes
+test_storage_api.StorageApiTests.test_mixed_multibyte_text_survives_a_roundtrip
+test_storage_api.StorageApiTests.test_roundtrip_overwrite_and_remove
+test_storage_api.StorageApiTests.test_text_that_cannot_be_encoded_is_a_clean_400_not_a_500
+test_storage_api.StorageApiTests.test_two_full_size_values_fit_in_one_request
+test_storage_api.StorageApiTests.test_unicode_survives
+test_storage_api.StorageApiTests.test_unknown_key_is_rejected_and_nothing_is_written
+test_storage_api.StorageApiTests.test_value_over_the_limit_is_rejected
+test_storage_api.StorageApiTests.test_write_is_atomic_when_one_entry_is_invalid
+test_storage_api.StorageApiTests.test_wrong_method_is_json_405
+
+## node (102)
+session persistence reports local-storage write failures
+full backup import validates shape and limits file size
+backup import rolls back previous data if either storage write fails
+AI requests have a bounded timeout and a readable timeout message
+retrying a session summary retains learning memory context
+the legacy controller no longer touches localStorage directly
+legacy scripts are loaded in order utils -> storage -> app by the Vue shell
+the synced public copy of storage.js matches the Flask static source
+history, favourites and review are Vue views; the legacy controller keeps no copy of them
+the Vue shell registers the view mounter and the data bridge before loading legacy scripts
+restoring a history session returns the user to the practice workbench
+history restore rejects empty sessions and filters invalid messages
+history restore clears stale composer and independent tutor context
+initLibrary shares the live stats object, so in-place mutation (legacy style) drives Vue reactivity
+reloadStats swaps in the freshly stored stats and keeps the store pointing at them
+importSessions: merges, dedupes by id, reports new count, and refreshes the snapshot
+importSessions: rejects non-arrays, unusable records and quota failures without touching data
+removeSession deletes one record and refreshes the snapshot
+duePhrases / gradePhrase: only due phrases are listed and grading reschedules + persists via the controller
+gradePhrase falls back to writing stats itself when the controller is not there
+removePhrase splices by index and persists
+toast raises the speakmate:toast event the controller listens for
+levelLabel maps known levels and has a neutral fallback
+the mode dropdown labels match what each mode really does
+the backend interview mode really is an employer/recruiter interview (so the label stays truthful)
+README describes the interview mode as 面试练习, not 角色扮演
+no user-visible source labels the interview mode 角色扮演
+the interview review section keeps its own interview wording
+source files contain no voice feature code or UI text
+utils no longer exports the read-back helpers
+utf8ByteLength counts UTF-8 bytes: ASCII 1, Chinese 3, emoji 4
+the manual fallback (no TextEncoder, e.g. old WebView/jsdom) gives the same sizes as TextEncoder
+frontend and backend share ONE per-value limit: 30 MiB of UTF-8 bytes
+real 30 MiB limit, ASCII: exactly 30 MiB is accepted and saved
+real 30 MiB limit, Chinese (3 bytes/char): exactly 30 MiB is accepted and saved
+real 30 MiB limit, ASCII: one byte over is refused synchronously and leaves no trace
+real 30 MiB limit, Chinese: fewer than 20 Mi CHARACTERS but over 30 MiB BYTES is refused (the F3 regression)
+ASCII between the old 20 Mi character limit and 30 MiB is now accepted, like the database
+size limit also works through the manual byte counter
+isPermanentStatus: client errors are permanent, timeouts / rate limits / 5xx are not
+HTTP 400: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+HTTP 413: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+HTTP 422: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+a whenSaved() waiter registered BEFORE the permanent failure is released with false, not left hanging
+a refused key does not block healthy keys: the batch is split and only the culprit stays failed
+after the cause is fixed, retryFailedWrites() saves the kept value and reports success
+retryFailedWrites() while the server still refuses fails again once and stops
+writing a new value to a refused key sends it again (no manual retry needed)
+a newer write made while the refused one was in flight is not marked as failed
+removing a refused key clears its failure
+HTTP 500: still retried automatically, then saved when the server recovers
+HTTP 502: still retried automatically, then saved when the server recovers
+HTTP 503: still retried automatically, then saved when the server recovers
+HTTP 504: still retried automatically, then saved when the server recovers
+HTTP 408: still retried automatically, then saved when the server recovers
+HTTP 429: still retried automatically, then saved when the server recovers
+network failure (fetch rejects): still retried automatically and recovers
+a temporary outage followed by a permanent refusal: data is neither dropped nor retried forever
+frontend/public/legacy/*.js is an exact copy of static/js/*.js (run `npm run build` / sync-legacy to refresh)
+saveFailureHint blames the local database in server mode and the browser only in fallback mode
+no user-facing text still claims the browser ran out of space while SQLite is in use
+readStats: missing key yields the normalized empty stats shape
+readStats: corrupt JSON falls back to empty stats instead of throwing
+readStats: string phrases are normalized to objects, invalid entries dropped
+writeStats: round-trips and reports success; reports false when the backend rejects the write
+readSessionsForWrite: corrupt raw data is copied to the unreadable key exactly once, then returns []
+readSessionsForWrite: readable list comes back unchanged
+writeSessions: caps at the session limit and reports truncation
+writeSessions: a successful uncapped write reports saved without truncation
+mergeImportedSessions: dedupes by id, fresh first, sorted by updatedAt desc, capped
+cleanImportedSessions: keeps only records with usable history, capped to the newest 300 messages
+cleanImportedStats: keeps only well-shaped phrases and mistakes
+theme: get returns null when unset and set round-trips
+backup import rollback primitives: raw, rawSet, remove are exposed and behave
+load: empty database + empty localStorage starts in server mode and marks itself migrated
+load: first run copies existing localStorage data into the database and leaves localStorage intact
+load: migration happens once - a later empty database is NOT refilled from localStorage
+load: migration never overwrites rows the database already has
+load: unreachable server falls back to localStorage and keeps working
+load: a failed migration upload falls back to localStorage instead of half-importing
+load: a garbage response from the server is treated as unavailable
+server mode: reads are synchronous and writes reach the database in the background
+server mode: a burst of writes is coalesced and the newest value wins
+server mode: removing a key deletes the row
+server mode: writeSessions keeps the 100-record cap and persists the capped list
+server mode: an oversize value is refused synchronously so callers can roll back
+server mode: a failing database keeps data in memory, warns once, retries, and recovers
+server mode: a write made while a failed one is retrying is not lost or reordered
+server mode: corrupt history is still copied aside before the next save
+knowledge tutor quick actions reference the latest actual roleplay lines
+knowledge tutor keeps its own multi-turn context and does not take over roleplay
+failed identical tutor retry reuses the original learner bubble
+CSV contains BOM, real line breaks and escaped quotes
+review ladder: remembered phrases go 3 -> 7 -> 14 -> 30 days and stay capped
+review ladder: forgotten phrase resets to tomorrow
+Vue sidebar exposes all five primary destinations
+Vue navigation calls the compatibility bridge rather than duplicating legacy handlers
+legacy screen changes synchronize Vue active navigation state
+Vue practice config preserves legacy difficulty selector compatibility
+Vue practice launcher and legacy controller share one start bridge
+Vue practice home provides the legacy setup error target
+legacy controller mirrors chat state into the Vue workbench
+
+## e2e_vue (23)
+旧版控制器加载完成
+健康检查显示 AI 服务已配置
+点击开始后进入练习工作台
+Vue 对话窗口显示 AI 开场白
+输入框在练习开始后可用
+“给我一点提示”按钮可用
+发送后 Vue 窗口出现“我的表达”和 AI 回复
+对话窗口没有任何语音控件（朗读/语音输入/跟读已移除）
+本轮反馈卡片显示在 Vue 窗口
+发送成功后输入框已清空
+忙碌状态已结束
+“使用这句”会把提示写入 Vue 输入框
+Vue 窗口可显示错误
+打开历史后侧边栏高亮“练习历史”
+关闭弹窗后侧边栏高亮回到“练习大厅”
+结束练习后生成复盘
+结束练习后输入框被禁用
+从历史恢复后 Vue 窗口显示完整对话
+恢复后保留本轮反馈卡片
+恢复后可继续输入
+恢复记录后练习大厅的主题选择与记录一致
+恢复记录后难度选择与记录一致
+知识助手可正常回答
+
+## e2e_modals (31)
+A1 打开练习历史显示 1 条记录
+A2 点击“查看复盘”显示复盘
+A3 复盘页提供“返回练习历史”，不必关闭再重开
+A4 返回后重新看到历史列表
+A5 返回历史后侧边栏仍高亮“练习历史”
+A6 打开我的收藏显示 2 条
+A7 进入今日短语复习
+A8 复习完成后显示空状态
+A9 复习空状态提供“返回我的收藏”
+A10 返回后重新看到收藏列表
+A11 关闭后侧边栏回到“练习大厅”
+A12 复习完毕后大厅“今日复习”按钮隐藏
+A13 连续快速切换后弹窗内容与最后一次点击一致
+A14 快速切换后弹窗仍能正常关闭
+A15 控制台无报错
+B1 回到大厅后出现“返回进行中的练习”入口
+B2 点击入口回到练习工作台
+B8 AI 忙碌时点击开始会提示“AI 正在处理”："AI 正在处理上一个请求，请稍候再开始新练习"
+B3 提示回来时不覆盖已打开的“练习历史”
+B4 复盘生成完成时不覆盖已打开的“练习历史”
+B5 复盘在后台完成时给出提示："复盘已生成，可在「练习历史」中点“查看复盘”"
+B6 历史列表内容保持完整
+B6b 后台生成的复盘直接出现在已打开的历史列表里
+B7 复盘已保存，可在历史中查看
+B9 控制台无报错
+C1 已有 35 条记录时新增一条后应保留 36 条（实际 36），不得静默丢弃旧记录
+C2 控制台无报错
+D0 页面在历史数据损坏时仍能正常加载
+D1 覆盖前已把损坏的原始数据另存一份
+D2 新练习记录正常保存
+D3 控制台无报错
+
+## e2e_storage (44)
+S1.1 启动时应用已保存的深色主题
+S1.2 切换主题后写入存储
+S1.3 历史列表显示 2 条
+S1.4 历史页存在导入文件输入
+S1.5 导入提示“已导入 1 条新记录”（重复 id 不计入）
+S1.6 合并后按时间倒序且去重
+S1.7 重复 id 以当前记录为准
+S1.8 导入后列表刷新为 3 条
+S1.9 删除后仅移除目标记录
+S1.10 非数组文件导入失败并提示
+S1.11 失败导入不改动历史数据
+S1.12 设置页存在备份导入输入
+S1.13 非备份文件被拒绝
+S1.14 被拒绝的备份不改动统计
+S1.15 完整备份导入成功
+S1.16 统计被清洗后写入（坏短语/坏错题已剔除）
+S1.17 备份会话替换本地历史，空会话被剔除
+S1.18 侧栏统计立即刷新为导入的数值
+S1.19 备份中的主题被应用并保存
+S1.20 控制台无报错
+S2.1 写入历史被拒绝时提示“已恢复导入前的数据”
+S2.2 统计已回滚到导入前
+S2.3 历史保持导入前原样
+S2.4 界面没有显示未成功写入的数值
+S2.5 数据库里也是导入前的数据
+S2.6 控制台无报错
+S3.1 首次启动把 localStorage 的历史/统计/主题导入数据库
+S3.2 写入“已迁移”标记
+S3.3 应用运行在数据库模式
+S3.4 原 localStorage 数据保留为备份
+S3.5 提示已导入旧数据
+S3.6 切换主题后数据库已更新
+S3.7 历史页显示 2 条
+S3.8 删除记录后数据库只剩 1 条
+S3.9 新浏览器环境读到数据库里的主题
+S3.10 新浏览器环境看到数据库里的 1 条历史（数据不再绑定在某个浏览器上）
+S3.11 已迁移后不再重复导入
+S3.12 控制台无报错
+S3.13 数据库写入失败时提示用户
+S3.14 界面和内存里仍是新主题
+S3.15 数据库尚未收到该改动，且标记为待保存
+S3.16 服务恢复后自动重试并保存
+S3.17 数据库最终拿到新主题
+S3.18 提示数据库已恢复
+
+## browser(静态提取,未执行) (18)
+B-1 开场白气泡在真实渲染中可见
+B-2 Vue 输入框可见且可聚焦
+B-3 本轮反馈卡片可见
+B-4 发送后输入框清空
+B-5 复制英文走真实剪贴板
+B-6 聊天窗口里没有任何语音控件
+B-7 提示弹窗在真实浏览器中可见
+B-8 弹窗打开后焦点落在弹窗内
+B-9 按 Esc 可关闭弹窗
+B-10 结束练习后复盘弹窗展示
+B-11 控制台无报错
+B-12 预置历史记录卡片可见
+B-13 复盘弹窗展示
+B-14 预置收藏短语可见
+B-15 控制台无报错
+B-16 离开练习页后大厅出现“返回进行中的练习”
+B-17 点击入口回到练习工作台
+B-18 控制台无报错

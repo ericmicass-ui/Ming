@@ -1,0 +1,31 @@
+
+> speakmate-frontend@1.0.0 prebuild
+> node scripts/sync-legacy.mjs
+
+legacy scripts synchronised from static/js
+
+> speakmate-frontend@1.0.0 build
+> vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 26 modules transformed.
+rendering chunks...
+computing gzip size...
+../static/vue/index.html                  1.05 kB │ gzip:  0.66 kB
+../static/vue/assets/index-CcI9BnZ1.css  44.72 kB │ gzip:  9.36 kB
+../static/vue/assets/index-8aOx0ORK.js   99.93 kB │ gzip: 39.02 kB
+✓ built in 1.46s
+
+> speakmate-frontend@1.0.0 build:e2e
+> node scripts/sync-legacy.mjs && vite build -c vite.e2e.config.js
+
+legacy scripts synchronised from static/js
+vite v6.4.6 building for production...
+transforming...
+✓ 24 modules transformed.
+rendering chunks...
+computing gzip size...
+../.e2e-bundle/speakmate-frontend.css   44.72 kB │ gzip:  9.36 kB
+../.e2e-bundle/app.iife.js             101.10 kB │ gzip: 39.50 kB
+✓ built in 1.41s

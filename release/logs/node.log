@@ -1,0 +1,622 @@
+TAP version 13
+# Subtest: session persistence reports local-storage write failures
+ok 1 - session persistence reports local-storage write failures
+  ---
+  duration_ms: 0.83465
+  type: 'test'
+  ...
+# Subtest: full backup import validates shape and limits file size
+ok 2 - full backup import validates shape and limits file size
+  ---
+  duration_ms: 0.196367
+  type: 'test'
+  ...
+# Subtest: backup import rolls back previous data if either storage write fails
+ok 3 - backup import rolls back previous data if either storage write fails
+  ---
+  duration_ms: 0.16182
+  type: 'test'
+  ...
+# Subtest: AI requests have a bounded timeout and a readable timeout message
+ok 4 - AI requests have a bounded timeout and a readable timeout message
+  ---
+  duration_ms: 0.346099
+  type: 'test'
+  ...
+# Subtest: retrying a session summary retains learning memory context
+ok 5 - retrying a session summary retains learning memory context
+  ---
+  duration_ms: 0.162896
+  type: 'test'
+  ...
+# Subtest: the legacy controller no longer touches localStorage directly
+ok 6 - the legacy controller no longer touches localStorage directly
+  ---
+  duration_ms: 0.181443
+  type: 'test'
+  ...
+# Subtest: legacy scripts are loaded in order utils -> storage -> app by the Vue shell
+ok 7 - legacy scripts are loaded in order utils -> storage -> app by the Vue shell
+  ---
+  duration_ms: 0.27232
+  type: 'test'
+  ...
+# Subtest: the synced public copy of storage.js matches the Flask static source
+ok 8 - the synced public copy of storage.js matches the Flask static source
+  ---
+  duration_ms: 0.280988
+  type: 'test'
+  ...
+# Subtest: history, favourites and review are Vue views; the legacy controller keeps no copy of them
+ok 9 - history, favourites and review are Vue views; the legacy controller keeps no copy of them
+  ---
+  duration_ms: 0.296276
+  type: 'test'
+  ...
+# Subtest: the Vue shell registers the view mounter and the data bridge before loading legacy scripts
+ok 10 - the Vue shell registers the view mounter and the data bridge before loading legacy scripts
+  ---
+  duration_ms: 0.341443
+  type: 'test'
+  ...
+# Subtest: restoring a history session returns the user to the practice workbench
+ok 11 - restoring a history session returns the user to the practice workbench
+  ---
+  duration_ms: 0.899736
+  type: 'test'
+  ...
+# Subtest: history restore rejects empty sessions and filters invalid messages
+ok 12 - history restore rejects empty sessions and filters invalid messages
+  ---
+  duration_ms: 0.211316
+  type: 'test'
+  ...
+# Subtest: history restore clears stale composer and independent tutor context
+ok 13 - history restore clears stale composer and independent tutor context
+  ---
+  duration_ms: 0.169575
+  type: 'test'
+  ...
+# Subtest: initLibrary shares the live stats object, so in-place mutation (legacy style) drives Vue reactivity
+ok 14 - initLibrary shares the live stats object, so in-place mutation (legacy style) drives Vue reactivity
+  ---
+  duration_ms: 4.065134
+  type: 'test'
+  ...
+# Subtest: reloadStats swaps in the freshly stored stats and keeps the store pointing at them
+ok 15 - reloadStats swaps in the freshly stored stats and keeps the store pointing at them
+  ---
+  duration_ms: 0.603409
+  type: 'test'
+  ...
+# Subtest: importSessions: merges, dedupes by id, reports new count, and refreshes the snapshot
+ok 16 - importSessions: merges, dedupes by id, reports new count, and refreshes the snapshot
+  ---
+  duration_ms: 1.224336
+  type: 'test'
+  ...
+# Subtest: importSessions: rejects non-arrays, unusable records and quota failures without touching data
+ok 17 - importSessions: rejects non-arrays, unusable records and quota failures without touching data
+  ---
+  duration_ms: 0.740824
+  type: 'test'
+  ...
+# Subtest: removeSession deletes one record and refreshes the snapshot
+ok 18 - removeSession deletes one record and refreshes the snapshot
+  ---
+  duration_ms: 0.352066
+  type: 'test'
+  ...
+# Subtest: duePhrases / gradePhrase: only due phrases are listed and grading reschedules + persists via the controller
+ok 19 - duePhrases / gradePhrase: only due phrases are listed and grading reschedules + persists via the controller
+  ---
+  duration_ms: 0.582505
+  type: 'test'
+  ...
+# Subtest: gradePhrase falls back to writing stats itself when the controller is not there
+ok 20 - gradePhrase falls back to writing stats itself when the controller is not there
+  ---
+  duration_ms: 0.37273
+  type: 'test'
+  ...
+# Subtest: removePhrase splices by index and persists
+ok 21 - removePhrase splices by index and persists
+  ---
+  duration_ms: 0.523176
+  type: 'test'
+  ...
+# Subtest: toast raises the speakmate:toast event the controller listens for
+ok 22 - toast raises the speakmate:toast event the controller listens for
+  ---
+  duration_ms: 0.342788
+  type: 'test'
+  ...
+# Subtest: levelLabel maps known levels and has a neutral fallback
+ok 23 - levelLabel maps known levels and has a neutral fallback
+  ---
+  duration_ms: 0.259943
+  type: 'test'
+  ...
+# Subtest: the mode dropdown labels match what each mode really does
+ok 24 - the mode dropdown labels match what each mode really does
+  ---
+  duration_ms: 1.483735
+  type: 'test'
+  ...
+# Subtest: the backend interview mode really is an employer/recruiter interview (so the label stays truthful)
+ok 25 - the backend interview mode really is an employer/recruiter interview (so the label stays truthful)
+  ---
+  duration_ms: 0.621892
+  type: 'test'
+  ...
+# Subtest: README describes the interview mode as 面试练习, not 角色扮演
+ok 26 - README describes the interview mode as 面试练习, not 角色扮演
+  ---
+  duration_ms: 0.34382
+  type: 'test'
+  ...
+# Subtest: no user-visible source labels the interview mode 角色扮演
+ok 27 - no user-visible source labels the interview mode 角色扮演
+  ---
+  duration_ms: 2.693561
+  type: 'test'
+  ...
+# Subtest: the interview review section keeps its own interview wording
+ok 28 - the interview review section keeps its own interview wording
+  ---
+  duration_ms: 0.299343
+  type: 'test'
+  ...
+# Subtest: source files contain no voice feature code or UI text
+ok 29 - source files contain no voice feature code or UI text
+  ---
+  duration_ms: 9.396506
+  type: 'test'
+  ...
+# Subtest: utils no longer exports the read-back helpers
+ok 30 - utils no longer exports the read-back helpers
+  ---
+  duration_ms: 0.788041
+  type: 'test'
+  ...
+# Subtest: utf8ByteLength counts UTF-8 bytes: ASCII 1, Chinese 3, emoji 4
+ok 31 - utf8ByteLength counts UTF-8 bytes: ASCII 1, Chinese 3, emoji 4
+  ---
+  duration_ms: 3.076201
+  type: 'test'
+  ...
+# Subtest: the manual fallback (no TextEncoder, e.g. old WebView/jsdom) gives the same sizes as TextEncoder
+ok 32 - the manual fallback (no TextEncoder, e.g. old WebView/jsdom) gives the same sizes as TextEncoder
+  ---
+  duration_ms: 3.337753
+  type: 'test'
+  ...
+# Subtest: frontend and backend share ONE per-value limit: 30 MiB of UTF-8 bytes
+ok 33 - frontend and backend share ONE per-value limit: 30 MiB of UTF-8 bytes
+  ---
+  duration_ms: 0.717872
+  type: 'test'
+  ...
+# Subtest: real 30 MiB limit, ASCII: exactly 30 MiB is accepted and saved
+ok 34 - real 30 MiB limit, ASCII: exactly 30 MiB is accepted and saved
+  ---
+  duration_ms: 260.413687
+  type: 'test'
+  ...
+# Subtest: real 30 MiB limit, Chinese (3 bytes/char): exactly 30 MiB is accepted and saved
+ok 35 - real 30 MiB limit, Chinese (3 bytes/char): exactly 30 MiB is accepted and saved
+  ---
+  duration_ms: 142.95986
+  type: 'test'
+  ...
+# Subtest: real 30 MiB limit, ASCII: one byte over is refused synchronously and leaves no trace
+ok 36 - real 30 MiB limit, ASCII: one byte over is refused synchronously and leaves no trace
+  ---
+  duration_ms: 31.147715
+  type: 'test'
+  ...
+# Subtest: real 30 MiB limit, Chinese: fewer than 20 Mi CHARACTERS but over 30 MiB BYTES is refused (the F3 regression)
+ok 37 - real 30 MiB limit, Chinese: fewer than 20 Mi CHARACTERS but over 30 MiB BYTES is refused (the F3 regression)
+  ---
+  duration_ms: 72.815699
+  type: 'test'
+  ...
+# Subtest: ASCII between the old 20 Mi character limit and 30 MiB is now accepted, like the database
+ok 38 - ASCII between the old 20 Mi character limit and 30 MiB is now accepted, like the database
+  ---
+  duration_ms: 180.051056
+  type: 'test'
+  ...
+# Subtest: size limit also works through the manual byte counter
+ok 39 - size limit also works through the manual byte counter
+  ---
+  duration_ms: 1.231751
+  type: 'test'
+  ...
+# Subtest: isPermanentStatus: client errors are permanent, timeouts / rate limits / 5xx are not
+ok 40 - isPermanentStatus: client errors are permanent, timeouts / rate limits / 5xx are not
+  ---
+  duration_ms: 0.61407
+  type: 'test'
+  ...
+# Subtest: HTTP 400: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+ok 41 - HTTP 400: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+  ---
+  duration_ms: 126.087898
+  type: 'test'
+  ...
+# Subtest: HTTP 413: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+ok 42 - HTTP 413: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+  ---
+  duration_ms: 123.69524
+  type: 'test'
+  ...
+# Subtest: HTTP 422: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+ok 43 - HTTP 422: no endless retry, data kept in memory, user told, whenSaved() reports the failure
+  ---
+  duration_ms: 123.591861
+  type: 'test'
+  ...
+# Subtest: a whenSaved() waiter registered BEFORE the permanent failure is released with false, not left hanging
+ok 44 - a whenSaved() waiter registered BEFORE the permanent failure is released with false, not left hanging
+  ---
+  duration_ms: 1.872025
+  type: 'test'
+  ...
+# Subtest: a refused key does not block healthy keys: the batch is split and only the culprit stays failed
+ok 45 - a refused key does not block healthy keys: the batch is split and only the culprit stays failed
+  ---
+  duration_ms: 108.554512
+  type: 'test'
+  ...
+# Subtest: after the cause is fixed, retryFailedWrites() saves the kept value and reports success
+ok 46 - after the cause is fixed, retryFailedWrites() saves the kept value and reports success
+  ---
+  duration_ms: 4.207413
+  type: 'test'
+  ...
+# Subtest: retryFailedWrites() while the server still refuses fails again once and stops
+ok 47 - retryFailedWrites() while the server still refuses fails again once and stops
+  ---
+  duration_ms: 83.660348
+  type: 'test'
+  ...
+# Subtest: writing a new value to a refused key sends it again (no manual retry needed)
+ok 48 - writing a new value to a refused key sends it again (no manual retry needed)
+  ---
+  duration_ms: 3.117242
+  type: 'test'
+  ...
+# Subtest: a newer write made while the refused one was in flight is not marked as failed
+ok 49 - a newer write made while the refused one was in flight is not marked as failed
+  ---
+  duration_ms: 12.766614
+  type: 'test'
+  ...
+# Subtest: removing a refused key clears its failure
+ok 50 - removing a refused key clears its failure
+  ---
+  duration_ms: 2.554029
+  type: 'test'
+  ...
+# Subtest: HTTP 500: still retried automatically, then saved when the server recovers
+ok 51 - HTTP 500: still retried automatically, then saved when the server recovers
+  ---
+  duration_ms: 47.267687
+  type: 'test'
+  ...
+# Subtest: HTTP 502: still retried automatically, then saved when the server recovers
+ok 52 - HTTP 502: still retried automatically, then saved when the server recovers
+  ---
+  duration_ms: 46.996497
+  type: 'test'
+  ...
+# Subtest: HTTP 503: still retried automatically, then saved when the server recovers
+ok 53 - HTTP 503: still retried automatically, then saved when the server recovers
+  ---
+  duration_ms: 52.483863
+  type: 'test'
+  ...
+# Subtest: HTTP 504: still retried automatically, then saved when the server recovers
+ok 54 - HTTP 504: still retried automatically, then saved when the server recovers
+  ---
+  duration_ms: 48.599411
+  type: 'test'
+  ...
+# Subtest: HTTP 408: still retried automatically, then saved when the server recovers
+ok 55 - HTTP 408: still retried automatically, then saved when the server recovers
+  ---
+  duration_ms: 47.306872
+  type: 'test'
+  ...
+# Subtest: HTTP 429: still retried automatically, then saved when the server recovers
+ok 56 - HTTP 429: still retried automatically, then saved when the server recovers
+  ---
+  duration_ms: 47.258767
+  type: 'test'
+  ...
+# Subtest: network failure (fetch rejects): still retried automatically and recovers
+ok 57 - network failure (fetch rejects): still retried automatically and recovers
+  ---
+  duration_ms: 47.798028
+  type: 'test'
+  ...
+# Subtest: a temporary outage followed by a permanent refusal: data is neither dropped nor retried forever
+ok 58 - a temporary outage followed by a permanent refusal: data is neither dropped nor retried forever
+  ---
+  duration_ms: 131.932293
+  type: 'test'
+  ...
+# Subtest: frontend/public/legacy/*.js is an exact copy of static/js/*.js (run `npm run build` / sync-legacy to refresh)
+ok 59 - frontend/public/legacy/*.js is an exact copy of static/js/*.js (run `npm run build` / sync-legacy to refresh)
+  ---
+  duration_ms: 0.803615
+  type: 'test'
+  ...
+# Subtest: saveFailureHint blames the local database in server mode and the browser only in fallback mode
+ok 60 - saveFailureHint blames the local database in server mode and the browser only in fallback mode
+  ---
+  duration_ms: 0.972657
+  type: 'test'
+  ...
+# Subtest: no user-facing text still claims the browser ran out of space while SQLite is in use
+ok 61 - no user-facing text still claims the browser ran out of space while SQLite is in use
+  ---
+  duration_ms: 0.420287
+  type: 'test'
+  ...
+# Subtest: readStats: missing key yields the normalized empty stats shape
+ok 62 - readStats: missing key yields the normalized empty stats shape
+  ---
+  duration_ms: 14.279903
+  type: 'test'
+  ...
+# Subtest: readStats: corrupt JSON falls back to empty stats instead of throwing
+ok 63 - readStats: corrupt JSON falls back to empty stats instead of throwing
+  ---
+  duration_ms: 0.555829
+  type: 'test'
+  ...
+# Subtest: readStats: string phrases are normalized to objects, invalid entries dropped
+ok 64 - readStats: string phrases are normalized to objects, invalid entries dropped
+  ---
+  duration_ms: 0.932003
+  type: 'test'
+  ...
+# Subtest: writeStats: round-trips and reports success; reports false when the backend rejects the write
+ok 65 - writeStats: round-trips and reports success; reports false when the backend rejects the write
+  ---
+  duration_ms: 0.715915
+  type: 'test'
+  ...
+# Subtest: readSessionsForWrite: corrupt raw data is copied to the unreadable key exactly once, then returns []
+ok 66 - readSessionsForWrite: corrupt raw data is copied to the unreadable key exactly once, then returns []
+  ---
+  duration_ms: 1.335816
+  type: 'test'
+  ...
+# Subtest: readSessionsForWrite: readable list comes back unchanged
+ok 67 - readSessionsForWrite: readable list comes back unchanged
+  ---
+  duration_ms: 0.411342
+  type: 'test'
+  ...
+# Subtest: writeSessions: caps at the session limit and reports truncation
+ok 68 - writeSessions: caps at the session limit and reports truncation
+  ---
+  duration_ms: 0.469645
+  type: 'test'
+  ...
+# Subtest: writeSessions: a successful uncapped write reports saved without truncation
+ok 69 - writeSessions: a successful uncapped write reports saved without truncation
+  ---
+  duration_ms: 0.203259
+  type: 'test'
+  ...
+# Subtest: mergeImportedSessions: dedupes by id, fresh first, sorted by updatedAt desc, capped
+ok 70 - mergeImportedSessions: dedupes by id, fresh first, sorted by updatedAt desc, capped
+  ---
+  duration_ms: 0.566173
+  type: 'test'
+  ...
+# Subtest: cleanImportedSessions: keeps only records with usable history, capped to the newest 300 messages
+ok 71 - cleanImportedSessions: keeps only records with usable history, capped to the newest 300 messages
+  ---
+  duration_ms: 0.662364
+  type: 'test'
+  ...
+# Subtest: cleanImportedStats: keeps only well-shaped phrases and mistakes
+ok 72 - cleanImportedStats: keeps only well-shaped phrases and mistakes
+  ---
+  duration_ms: 0.330973
+  type: 'test'
+  ...
+# Subtest: theme: get returns null when unset and set round-trips
+ok 73 - theme: get returns null when unset and set round-trips
+  ---
+  duration_ms: 0.1961
+  type: 'test'
+  ...
+# Subtest: backup import rollback primitives: raw, rawSet, remove are exposed and behave
+ok 74 - backup import rollback primitives: raw, rawSet, remove are exposed and behave
+  ---
+  duration_ms: 0.271455
+  type: 'test'
+  ...
+# Subtest: load: empty database + empty localStorage starts in server mode and marks itself migrated
+ok 75 - load: empty database + empty localStorage starts in server mode and marks itself migrated
+  ---
+  duration_ms: 0.5999
+  type: 'test'
+  ...
+# Subtest: load: first run copies existing localStorage data into the database and leaves localStorage intact
+ok 76 - load: first run copies existing localStorage data into the database and leaves localStorage intact
+  ---
+  duration_ms: 0.360291
+  type: 'test'
+  ...
+# Subtest: load: migration happens once - a later empty database is NOT refilled from localStorage
+ok 77 - load: migration happens once - a later empty database is NOT refilled from localStorage
+  ---
+  duration_ms: 0.718516
+  type: 'test'
+  ...
+# Subtest: load: migration never overwrites rows the database already has
+ok 78 - load: migration never overwrites rows the database already has
+  ---
+  duration_ms: 0.438368
+  type: 'test'
+  ...
+# Subtest: load: unreachable server falls back to localStorage and keeps working
+ok 79 - load: unreachable server falls back to localStorage and keeps working
+  ---
+  duration_ms: 0.337774
+  type: 'test'
+  ...
+# Subtest: load: a failed migration upload falls back to localStorage instead of half-importing
+ok 80 - load: a failed migration upload falls back to localStorage instead of half-importing
+  ---
+  duration_ms: 0.370998
+  type: 'test'
+  ...
+# Subtest: load: a garbage response from the server is treated as unavailable
+ok 81 - load: a garbage response from the server is treated as unavailable
+  ---
+  duration_ms: 0.329546
+  type: 'test'
+  ...
+# Subtest: server mode: reads are synchronous and writes reach the database in the background
+ok 82 - server mode: reads are synchronous and writes reach the database in the background
+  ---
+  duration_ms: 17.150236
+  type: 'test'
+  ...
+# Subtest: server mode: a burst of writes is coalesced and the newest value wins
+ok 83 - server mode: a burst of writes is coalesced and the newest value wins
+  ---
+  duration_ms: 20.325617
+  type: 'test'
+  ...
+# Subtest: server mode: removing a key deletes the row
+ok 84 - server mode: removing a key deletes the row
+  ---
+  duration_ms: 5.648053
+  type: 'test'
+  ...
+# Subtest: server mode: writeSessions keeps the 100-record cap and persists the capped list
+ok 85 - server mode: writeSessions keeps the 100-record cap and persists the capped list
+  ---
+  duration_ms: 5.062381
+  type: 'test'
+  ...
+# Subtest: server mode: an oversize value is refused synchronously so callers can roll back
+ok 86 - server mode: an oversize value is refused synchronously so callers can roll back
+  ---
+  duration_ms: 4.951415
+  type: 'test'
+  ...
+# Subtest: server mode: a failing database keeps data in memory, warns once, retries, and recovers
+ok 87 - server mode: a failing database keeps data in memory, warns once, retries, and recovers
+  ---
+  duration_ms: 120.986987
+  type: 'test'
+  ...
+# Subtest: server mode: a write made while a failed one is retrying is not lost or reordered
+ok 88 - server mode: a write made while a failed one is retrying is not lost or reordered
+  ---
+  duration_ms: 83.020481
+  type: 'test'
+  ...
+# Subtest: server mode: corrupt history is still copied aside before the next save
+ok 89 - server mode: corrupt history is still copied aside before the next save
+  ---
+  duration_ms: 6.463446
+  type: 'test'
+  ...
+# Subtest: knowledge tutor quick actions reference the latest actual roleplay lines
+ok 90 - knowledge tutor quick actions reference the latest actual roleplay lines
+  ---
+  duration_ms: 7.121327
+  type: 'test'
+  ...
+# Subtest: knowledge tutor keeps its own multi-turn context and does not take over roleplay
+ok 91 - knowledge tutor keeps its own multi-turn context and does not take over roleplay
+  ---
+  duration_ms: 5.641701
+  type: 'test'
+  ...
+# Subtest: failed identical tutor retry reuses the original learner bubble
+ok 92 - failed identical tutor retry reuses the original learner bubble
+  ---
+  duration_ms: 1.980408
+  type: 'test'
+  ...
+# Subtest: CSV contains BOM, real line breaks and escaped quotes
+ok 93 - CSV contains BOM, real line breaks and escaped quotes
+  ---
+  duration_ms: 1.146672
+  type: 'test'
+  ...
+# Subtest: review ladder: remembered phrases go 3 -> 7 -> 14 -> 30 days and stay capped
+ok 94 - review ladder: remembered phrases go 3 -> 7 -> 14 -> 30 days and stay capped
+  ---
+  duration_ms: 0.766987
+  type: 'test'
+  ...
+# Subtest: review ladder: forgotten phrase resets to tomorrow
+ok 95 - review ladder: forgotten phrase resets to tomorrow
+  ---
+  duration_ms: 0.120173
+  type: 'test'
+  ...
+# Subtest: Vue sidebar exposes all five primary destinations
+ok 96 - Vue sidebar exposes all five primary destinations
+  ---
+  duration_ms: 0.580619
+  type: 'test'
+  ...
+# Subtest: Vue navigation calls the compatibility bridge rather than duplicating legacy handlers
+ok 97 - Vue navigation calls the compatibility bridge rather than duplicating legacy handlers
+  ---
+  duration_ms: 0.266157
+  type: 'test'
+  ...
+# Subtest: legacy screen changes synchronize Vue active navigation state
+ok 98 - legacy screen changes synchronize Vue active navigation state
+  ---
+  duration_ms: 0.080133
+  type: 'test'
+  ...
+# Subtest: Vue practice config preserves legacy difficulty selector compatibility
+ok 99 - Vue practice config preserves legacy difficulty selector compatibility
+  ---
+  duration_ms: 5.840324
+  type: 'test'
+  ...
+# Subtest: Vue practice launcher and legacy controller share one start bridge
+ok 100 - Vue practice launcher and legacy controller share one start bridge
+  ---
+  duration_ms: 0.887656
+  type: 'test'
+  ...
+# Subtest: Vue practice home provides the legacy setup error target
+ok 101 - Vue practice home provides the legacy setup error target
+  ---
+  duration_ms: 1.059929
+  type: 'test'
+  ...
+# Subtest: legacy controller mirrors chat state into the Vue workbench
+ok 102 - legacy controller mirrors chat state into the Vue workbench
+  ---
+  duration_ms: 0.212989
+  type: 'test'
+  ...
+1..102
+# tests 102
+# suites 0
+# pass 102
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2746.755527
